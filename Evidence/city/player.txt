@@ -1,0 +1,79 @@
+Mono path[0] = 'C:/Users/siddh/Desktop/Sid Project/Python/ChatGPT/Meridian/Build/Meridian_Data/Managed'
+Mono config path = 'C:/Users/siddh/Desktop/Sid Project/Python/ChatGPT/Meridian/Build/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.6.4f1 (12bfff696524)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Users/siddh/Desktop/Sid Project/Python/ChatGPT/Meridian/Build/Meridian_Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) Graphics (ID=0x164c)
+    Vendor:   ATI
+    VRAM:     7846 MB
+    Driver:   31.0.21925.1001
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.018 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+<RI> Input initialized.
+D3D11 device created for Microsoft Media Foundation video decoding.
+UnloadTime: 1.918000 ms
+Tower 1 (446.09, 0.00, -952.39)
+Tower 2 (1065.36, 0.00, -220.40)
+Tower 3 (355.83, 0.00, -5519.41)
+Read 45169 lots and 17580 streets in 3023 ms
+Street tiles 246
+Ready 3140 cells 45169 lots 3576470 verts in 7.843s collision 1894.704ms upload submission 117.7446ms
+Meridian AMD Radeon(TM) Graphics 1280x720 Direct3D11 lab=False hand=(-0.27, 21.51, -29.95)
+title (0.00, 21.70, -30.00) idle speed 0 line False anchor (0.00, 0.00, 0.00)
+map (0.00, 21.68, -30.00) fall speed 0.7845175 line False anchor (0.00, 0.00, 0.00)
+settings (0.00, 21.68, -30.00) fall speed 0.7845175 line False anchor (0.00, 0.00, 0.00)
+Resolution test 1600x900 Windowed
+Borderless test 1600x900 FullScreenWindow
+Window test 1280x720 Windowed
+encounter (0.00, 0.98, -23.30) attack speed 0 line False anchor (0.00, 0.00, 0.00)
+Encounter stage=1 expected 1
+relay (-26.00, 0.98, 56.00) idle speed 0 line False anchor (0.00, 0.00, 0.00)
+Repair stage=2 expected 2
+Restore stage=2 expected 2
+night (-26.00, 0.98, -95.00) idle speed 0 line False anchor (0.00, 0.00, 0.00)
+park (114.00, 24.33, 3227.00) fall speed 8.005708 line False anchor (0.00, 0.00, 0.00)
+rooftop (0.00, 19.67, -30.00) idle speed 0 line False anchor (0.00, 0.00, 0.00)
+street (-26.00, 0.98, -110.00) idle speed 0 line False anchor (0.00, 0.00, 0.00)
+Trial gates=8 completed=True
+charge (-26.00, 0.98, -92.00) charge speed 0 line False anchor (0.00, 0.00, 0.00)
+leap (-26.00, 12.13, -87.21) jump speed 29.44065 line False anchor (0.00, 0.00, 0.00)
+Charged takeoff height 12.12748 speed 26.47125
+Save error 0
+swing0 (0.19, 31.01, -111.46) swing speed 36.66957 line True anchor (-44.14, 117.44, -75.98)
+arc0 (-5.14, 22.39, -63.25) swing speed 53.78934 line True anchor (-4.79, 123.57, -11.07)
+swing1 (-17.24, 13.96, -1.82) swing speed 66.19375 line True anchor (-13.92, 108.44, 10.41)
+arc1 (-25.46, 31.03, 64.37) swing speed 73.36543 line True anchor (-13.92, 108.44, 10.41)
+swing2 (-26.13, 36.76, 36.54) swing speed 25.79333 line True anchor (-8.13, 133.54, 99.66)
+arc2 (-25.42, 21.16, 73.47) swing speed 47.45174 line True anchor (-8.13, 133.54, 99.66)
+swing3 (-22.15, 8.90, 123.64) swing speed 59.61842 line True anchor (-14.05, 75.44, 119.33)
+arc3 (-18.12, 33.73, 183.86) swing speed 58.92161 line True anchor (-44.67, 72.56, 191.30)
+swing4 (-17.83, 43.97, 241.21) swing speed 63.02276 line True anchor (-50.80, 86.18, 251.67)
+arc4 (-34.42, 60.15, 306.47) swing speed 66.08469 line True anchor (-13.29, 118.95, 336.43)
+zip (0.58, 27.64, -28.42) zip speed 24.05 line False anchor (6.94, 26.99, -10.93)
+zipEnd (6.89, 43.47, -11.37) wall speed 16 line False anchor (6.94, 26.99, -10.93)
+run0 (0.00, 295.00, 246.12) glide speed 85 line False anchor (6.94, 26.99, -10.93)
+run1 (0.00, 295.00, -245.56) glide speed 85 line False anchor (6.94, 26.99, -10.93)
+run2 (0.00, 295.00, 244.27) glide speed 85 line False anchor (6.94, 26.99, -10.93)
+run3 (0.00, 295.00, -245.65) glide speed 85 line False anchor (6.94, 26.99, -10.93)
+Mix bus 2567168 samples 48000 Hz peak 0.04011 RMS 0.002122
+QA complete peak activation 12.2514 ms swaps 146 evictions 99
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed

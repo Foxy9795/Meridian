@@ -1,0 +1,6 @@
+vendor/
+cache/
+__pycache__/
+
+*.jsonl
+*.part

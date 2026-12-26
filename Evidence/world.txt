@@ -1,0 +1,6 @@
+45169 clockwise polygons, 45169 unique identifiers, 3140 occupied cells
+Repeated IDs 0 outside map 0 maximum continuous map conversion error (m) 2.7284841053187847e-12
+Map texture raster spacing is 10 m per pixel. Runtime coordinates are float32.
+land 6086 18048
+parks 26335 74796
+valid 45169 17580 6596692
